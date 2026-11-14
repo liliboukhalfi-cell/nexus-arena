@@ -28,8 +28,33 @@ Double-clique sur **`Jouer-avec-un-pote.bat`** :
 | Changer d'arme | Touches 1-4 ou molette | — |
 | Recharger | R | Bouton R |
 | Sauter | Espace | Bouton ⤴ |
+| Construire un mur | B | Bouton 🧱 |
+| Ouvrir une porte / conduire une voiture | E | Bouton 🚪 / 🚗 (apparaît à côté) |
 | Vue 1ʳᵉ / 3ᵉ personne | V | — |
 | Plein écran | F (à l'accueil) | Bouton ⛶ |
+
+## 🏙 La carte (différente à chaque partie)
+
+À chaque partie (Survival, Duel, Loup, salons), une **ville est générée au hasard** à partir d'une graine envoyée à tous les joueurs :
+maisons, immeubles à étages, magasins, entrepôts avec mezzanine, tours à escalier en spirale, bunkers, ruines, parkings,
+stations-service, cours de conteneurs, postes de guet… Cinq ambiances (centre-ville, banlieue, zone industrielle, base militaire, ruines).
+On peut **entrer dans les bâtiments, monter par les escaliers jusqu'aux toits**, et **tirer par les fenêtres** (les fenêtres bloquent le
+passage mais pas les balles). Seul le mode Extinction garde son labyrinthe.
+
+**Construire** : touche **B** (ou bouton 🧱) pose un mur devant toi (5 max par personne, recharge 1,5 s). Les murs restent jusqu'à ce que
+les balles les cassent. Autorisé en Survival et en Duel.
+
+## 🌍 Monde vivant
+
+- **Voitures** : approche-toi d'une voiture en état de marche et appuie sur **E** (ou 🚗). ZQSD / joystick pour conduire, E pour sortir.
+  Elle écrase les monstres et **te protège** : c'est elle qui prend les coups (barre de vie 🚗 en haut de l'écran).
+  À bout de forces elle fume, prend feu puis **explose** (tu es éjecté, dégâts autour, vitres soufflées).
+- **Portes** qui s'ouvrent et se ferment (E / 🚪) ; les monstres savent les ouvrir.
+- **Vitres cassables** : un tir les brise, et on peut ensuite sauter par la fenêtre. **Lampadaires cassables** pour plonger une rue dans le noir.
+- **Butin** : soins 🩹 et munitions 📦 dans les bâtiments et en haut des tours (réapparaissent après 40 s).
+- **Météo** tirée au sort avec la carte : nuit claire, pluie, brouillard, orage, plein jour, crépuscule.
+- **Mini-carte** ronde : bâtiments, voitures, butin, monstres, coéquipiers.
+- **Monstres** : ils suivent ta piste partout (escaliers, étages, toits), sautent les obstacles, ouvrent les portes et cassent tes murs.
 
 ## Contenu
 
